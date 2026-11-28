@@ -2,7 +2,8 @@ from pathlib import Path
 from collections import defaultdict
 import re
 
-DATASET = Path("model2_data")
+BASE_DIR = Path(__file__).resolve().parent
+DATASET = BASE_DIR / "model2_data"
 
 groups = defaultdict(list)
 
